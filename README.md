@@ -4,7 +4,7 @@ Hybrid aircraft tracking application combining local ADS-B receiver data with gl
 
 ## Overview
 
-This project creates a custom flight tracking interface that leverages both hardware-based local reception and cloud-based global data. By combining your own ADS-B receiver (100-250 mile radius) with the Airplanes.live API, you get the best of both worlds: real-time local detail with global context.
+This project creates a custom flight tracking interface that leverages both hardware-based local reception and cloud-based global data. By combining a locally hosted ADS-B receiver (100-250 mile radius) with the Airplanes.live API, the best of both worlds: real-time local detail with global context.
 
 ## Architecture
 
